@@ -254,6 +254,26 @@
 	cold_protection = UPPER_TORSO
 	flags_inv = 0
 
+/obj/item/rig/light/offworlder/advanced
+	name = "advanced exo-stellar skeleton module"
+	suit_type = "advanced exo-stellar skeleton"
+	desc = "placeholder"
+	icon_state = "offworlder_rig_advanced"
+	helm_type = /obj/item/clothing/head/lightrig/offworlder/advanced
+	chest_type = /obj/item/clothing/suit/lightrig/offworlder/advanced
+	glove_type = /obj/item/clothing/gloves/rig/lightrig/offworlder/advanced
+	boot_type = /obj/item/clothing/shoes/magboots/lightrig/offworlder/advanced
+
+/obj/item/clothing/head/lightrig/offworlder/advanced
+	name = "advanced helmet"
+
+/obj/item/clothing/suit/lightrig/offworlder/advanced
+
+/obj/item/clothing/gloves/rig/lightrig/offworlder/advanced
+
+/obj/item/clothing/shoes/magboots/lightrig/offworlder/advanced
+	name = "boots"
+
 /obj/item/rig/light/offworlder/colorable
 	icon_state = "offworlder_rig_colorable"
 

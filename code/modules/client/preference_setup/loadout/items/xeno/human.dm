@@ -73,9 +73,16 @@
 	flags = GEAR_HAS_NAME_SELECTION | GEAR_HAS_DESC_SELECTION | GEAR_HAS_COLOR_SELECTION
 
 /datum/gear/offworlder_rig
-	display_name = "exo-stellar skeleton"
+	display_name = "exo-stellar skeleton selection"
 	path = /obj/item/rig/light/offworlder
 	whitelisted = list(SPECIES_HUMAN_OFFWORLD)
+
+/datum/gear/offworlder_rig/New()
+	..()
+	var/list/modules = list()
+	modules["exo-stellar skeleton module"] = /obj/item/rig/light/offworlder
+	modules["advanced exo-stellar skeleton module"] = /obj/item/rig/light/offworlder/advanced
+	gear_tweaks += new /datum/gear_tweak/path(modules)
 
 /datum/gear/offworlder_rig/colorable
 	display_name = "colorable exo-stellar skeleton"
